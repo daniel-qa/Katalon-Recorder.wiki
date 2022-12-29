@@ -2,7 +2,7 @@ Welcome to the Katalon-Recorder wiki!
 
 
 
-## 儲存變量/取得數值
+## 儲存變量/取得內容
 https://www.jianshu.com/p/9f55dffbb652
 
 ### storeText
