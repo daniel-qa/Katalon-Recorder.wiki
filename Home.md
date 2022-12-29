@@ -1,1 +1,11 @@
 Welcome to the Katalon-Recorder wiki!
+
+
+## storeAttribute
+
+这个命令很重要，有的时候我们只想要一个html标签里的某一个属性，就可以用这个命令。
+
+```
+storeAttribute    //a[@class='myclass']@href      x
+
+```
