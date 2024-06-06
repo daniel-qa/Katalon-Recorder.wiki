@@ -1,4 +1,17 @@
-Welcome to the Katalon-Recorder wiki!
+# Katalon
+
+
+## 迴圈
+
+* while 
+```
+storeEval  |  5  |  pages
+storeEval  |  1  |  pageIndex
+while | ${pageIndex}<${pages}
+click  |  do something
+storeEval | ${pageIndex} + 1 | pageIndex
+endWhile
+```
 
 
 
