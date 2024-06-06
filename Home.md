@@ -3,7 +3,7 @@
 
 ## 迴圈
 
-* while 
+* **while** 
 ```
 storeEval  |  5  |  pages
 storeEval  |  1  |  pageIndex
